@@ -4,7 +4,6 @@ I'm a full stack developer from Pakistan. I build REST APIs, dashboards and busi
 
 - Worked on enterprise applications with Vue.js and Spring Boot at Primehr, deputed to Huawei Technologies Pakistan (Jul to Oct 2026)
 - BS Computer Science, COMSATS University
-- Available for freelance work on [Fiverr](https://www.fiverr.com/huzaifakhan155)
 
 ## Projects
 
@@ -23,4 +22,4 @@ I'm a full stack developer from Pakistan. I build REST APIs, dashboards and busi
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/hkjadoon) · [Email](mailto:huzaifakhanjadoon80@gmail.com) · [Fiverr](https://www.fiverr.com/huzaifakhan155)
+[LinkedIn](https://linkedin.com/in/hkjadoon) · [Email](mailto:huzaifakhanjadoon80@gmail.com)
